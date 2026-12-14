@@ -26,3 +26,11 @@ python3 -P -s main.py
 ```
 
 This creates `/output/entry.txt`. Repeated runs write identical bytes.
+
+## Bounty
+
+[The Product Photo Prompt Formula on make.fun](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+
+![make.fun badge](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)
+![rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/senfreg/product-photo-prompt-formula/rank.svg)
+![reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/senfreg/product-photo-prompt-formula/reward.svg)
